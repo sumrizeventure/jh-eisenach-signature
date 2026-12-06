@@ -1,11 +1,14 @@
 # JH Eisenach – Google review signature
 
 Hosts the images for the Google review card used in the Gmail signature of the
-Jugendherberge Eisenach. The card links to the hostel's Google review page.
+Jugendherberge Eisenach. The card links to the hostel's Google review page. Below it,
+a quiet grey line ("Etwas hat nicht gepasst? Schreiben Sie uns hier.") opens an email
+to Eisenach@jugendherberge-th.de; only the word "hier" is a link.
 
 | File | Purpose |
 | --- | --- |
 | `jh-eisenach-review-widget.html` | The signature card. Open it in Chrome, press Ctrl+A, Ctrl+C and paste it into Gmail's signature editor. |
+| `assd.txt` | The same card as plain HTML code, for pasting into an HTML email (e.g. in ASSD). |
 | `jh-eisenach-logo.png` | Hostel logo on a white rounded tile (shown at 172×127 px, stored at 2×). |
 | `google-g.png` | Google "G" badge (shown at 30×30 px, stored at 3×). |
 
