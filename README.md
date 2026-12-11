@@ -33,3 +33,11 @@ content of `ghl-code.txt` where the card should appear.
 | `ghl-code.txt` | Paste-ready code for GHL: card image (links to the review page) + feedback line image (opens the email). |
 | `jh-eisenach-card-image.png` | The card as one image (340 px wide, stored at 3×). |
 | `jh-eisenach-feedback-image.png` | The grey feedback line as an image. |
+
+## Premium variant
+
+`jh-eisenach-premium-review-widget.html` is the same card in the premium style: the logo sits on a
+black "card face" image (`jh-eisenach-card-face.png`, graphite with a soft shadow, no chip, so it
+does not look like a payment card), the card has 18px corners and no divider. Install it like
+the normal card. `ghl-code-premium.txt` is its image version for GoHighLevel
+(`jh-eisenach-premium-card-image.png`, `jh-eisenach-premium-feedback-image.png`).
